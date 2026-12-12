@@ -62,4 +62,3 @@ The sample buys at 108, sells at 101, and ends with equity of 993.00.
    git push -u origin main
    ```
 
-4. Verify that GitHub shows the README, source code, and CSV on the `main` branch.
